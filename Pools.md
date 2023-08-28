@@ -1,0 +1,35 @@
+## [Factory](https://wavesexplorer.com/addresses/3PCuHsTU58WKhCqotbcSwABvdPzqqVAbbTv)
+### Global Shutdown
+Key: `%s__shutdown` \
+Type: Boolean
+
+### Pool Status
+Key: `%d%d%s__<internalAmountAsset>__<internalPriceAsset>__config` \
+Type: String \
+Index: 2
+
+Statuses:
+- Active = 1, pool without restrictions
+- Put disabled = 2, pool with put operation disabled
+- Matcher disabled = 3, pool with matcher operations disabled
+- Shutdown = 4, pool operations halted
+
+### One Token Operations Disabled
+No key means operations are enabled
+#### All pools
+Key: `%s__oneTokenOperationsDisabled` \
+Type: Boolean
+
+#### Specific pool
+Key: `%d%d%s__<amountAssetInternal>__<priceAssetInternal>__oneTokenOperationsDisabled` \
+Type: Boolean
+
+### Swap Disabled
+No key means operations are enabled
+#### All pools
+Key: `%s__swapDisabled` \
+Type: Boolean
+
+#### Specific pool
+Key: `%d%d%s__<amountAssetInternal>__<priceAssetInternal>__swapDisabled` \
+Type: Boolean

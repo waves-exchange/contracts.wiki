@@ -1,4 +1,5 @@
-## [Factory](https://wavesexplorer.com/addresses/3PCuHsTU58WKhCqotbcSwABvdPzqqVAbbTv)
+# Pools Settings
+## Storage: [Factory](https://wavesexplorer.com/addresses/3PCuHsTU58WKhCqotbcSwABvdPzqqVAbbTv)
 ### Global Shutdown
 Key: `%s__shutdown` \
 Type: Boolean

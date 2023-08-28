@@ -4,6 +4,15 @@ Key: `%s__shutdown` \
 Type: Boolean
 
 ### Pool Status
+```sh
+curl -X 'POST' \
+  'https://nodes.wavesnodes.com/utils/script/evaluate/3PCuHsTU58WKhCqotbcSwABvdPzqqVAbbTv?trace=false' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "expr": "getPoolStatusREADONLY(\"3PFzaH2ghpwANHFgjeva83N1yxzErELx2eh\")"
+}'
+```
 Key: `%d%d%s__<internalAmountAsset>__<internalPriceAsset>__config` \
 Type: String \
 Index: 2
@@ -16,6 +25,15 @@ Statuses:
 
 ### One Token Operations Disabled
 No key means operations are enabled
+```sh
+curl -X 'POST' \
+  'https://nodes.wavesnodes.com/utils/script/evaluate/3PCuHsTU58WKhCqotbcSwABvdPzqqVAbbTv?trace=false' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "expr": "isPoolOneTokenOperationsDisabledREADONLY(\"3PFzaH2ghpwANHFgjeva83N1yxzErELx2eh\")"
+}'
+```
 #### All pools
 Key: `%s__oneTokenOperationsDisabled` \
 Type: Boolean
@@ -26,6 +44,15 @@ Type: Boolean
 
 ### Swap Disabled
 No key means operations are enabled
+```sh
+curl -X 'POST' \
+  'https://nodes.wavesnodes.com/utils/script/evaluate/3PCuHsTU58WKhCqotbcSwABvdPzqqVAbbTv?trace=false' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "expr": "isPoolSwapDisabledREADONLY(\"3PFzaH2ghpwANHFgjeva83N1yxzErELx2eh\")"
+}'
+```
 #### All pools
 Key: `%s__swapDisabled` \
 Type: Boolean

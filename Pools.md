@@ -18,11 +18,12 @@ Key: `%d%d%s__<internalAmountAsset>__<internalPriceAsset>__config` \
 Type: String \
 Index: 2
 
-Statuses:
-- Active = 1, pool without restrictions
-- Put disabled = 2, pool with put operation disabled
-- Matcher disabled = 3, pool with matcher operations disabled
-- Shutdown = 4, pool operations halted
+| Status | Description |
+|:-|:-|
+| 0 | Active, pool without restrictions |
+| 1 | Put disabled, pool with put operation disabled |
+| 2 | Matcher disabled, pool with matcher operations disabled |
+| 3 | Shutdown, pool operations halted |
 
 ### One Token Operations Disabled
 No key means operations are enabled
